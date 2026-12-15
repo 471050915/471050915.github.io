@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "salt": "pm-2026-12-15",
+  "updatedAt": "2026-12-15",
+  "users": [
+    {
+      "username": "admin",
+      "passwordSha256": "42af0c423381559cae13798870bd6ceceddfdbfe5b5456cb5574e39c345207e0"
+    }
+  ]
+}
